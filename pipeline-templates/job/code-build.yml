@@ -3,7 +3,7 @@ parameters:
 jobs:
 - job: CodeBuild
   pool:
-    name: SLD Build pool - CD
+    name: SLD Build pool - CI
   variables:
   - group: BUILD Management Resources
   - name: SolutionBaseName
